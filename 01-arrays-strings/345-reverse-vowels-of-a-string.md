@@ -3,26 +3,26 @@
 ## Accepted code (language: python3)
 
     class Solution:
-    def reverseVowels(self, s: str) -> str:
-        vowels = "aeiouAEIOU"
-        found = []
+        def reverseVowels(self, s: str) -> str:
+            vowels = "aeiouAEIOU"
+            found = []
 
-        for char in s:
-            if char in vowels:
-                found.append(char)
+            for char in s:
+                if char in vowels:
+                    found.append(char)
 
-        found.reverse()
+            found.reverse()
 
-        result = []
-        j = 0
-        for char in s:
-            if char in vowels:
-                result.append(found[j])
-                j += 1
-            else:
-                result.append(char)
+            result = []
+            j = 0
+            for char in s:
+                if char in vowels:
+                    result.append(found[j])
+                    j += 1
+                else:
+                    result.append(char)
 
-        return "".join(result)
+            return "".join(result)
 
 ## Proof of acceptance ![view submission](..\proofs\345-reverse-vowels-of-a-string.png)
 
@@ -30,7 +30,7 @@
 
 the question is asking to reverse the vowels found in a given string and keep the consonants as they are rewrite the word again.
 
-so to solve this first we need to need identify the vowles and keep them in a separate list and reversing that because we want it reversed next is to creat a new result list to store the newly created string and then go throught the original string and identify wether each character is a vowel or a consonant and if the char is a vowel we append the first character frm our reversed collection of vawels to the result list if the char is consonant we append the char itself to the result string this way we can reverse the available vowels in a given string.
+so to solve this first we need to need identify the vowles and keep them in a separate list and reversing that because we want it reversed next is to creat a new result list to store the newly created string and then go throught the original string and identify wether each character is a vowel or a consonant and if the char is a vowel we append the first character frm our reversed collection of vowels to the result list if the char is consonant we append the char itself to the result string this way we can reverse the available vowels in a given string.
 
 ## Complexity analysis:
 
